@@ -1,4 +1,6 @@
+
+
 <a href="https://www.youtube.com/c/ÁreadaProgramação" target="_blank" rel="noopener noreferrer"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=social&logo=youtube&logoColor=red"></a>
-<a href="https://www.linkedin.com/in/alfredo-gomess" target="_blank" rel="noopener noreferrer"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=social&logo=linkedin&logoColor=0A66C2"></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=social&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI+PHBhdGggZD0iTTE5IDNoLTE0Yy0xLjEgMC0yIC45LTIgMnYxNGMwIDEuMS45IDIgMiAyaDE0YzEuMSAwIDItLjkgMi0ydi0xNGMwLTEuMS0uOS0yLTItMnptLTExIDE0aC0zdi05aDN2OXptLTEuNS0xMC4zYy0xIDAtMS44LS44LTEuOC0xLjhzLjgtMS44IDEuOC0xLjggMS44LjggMS44IDEuOC0uOCAxLjgtMS44IDEuOHptMTIuNSAxMC4zaC0zdi01LjZjMC0zLjQtNC0zLjEtNCAwdjUuNmgtM3YtOWgzdjEuM2MxLjQtMi42IDctMi44IDcgMi41djUuMnoiLz48L3N2Zz4=)](https://www.linkedin.com/in/alfredo-gomess)
 
 <!-- <p align="left"><img width=100% src="https://media.giphy.com/media/IThjAlJnD9WNO/giphy.gif"></p> -->
